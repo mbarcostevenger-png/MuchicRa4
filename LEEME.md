@@ -31,3 +31,9 @@ Se incorporan imágenes referenciales fotorrealistas generadas con IA (no fotogr
 2. En https://app.netlify.com → Add new site → Import from Git → elige el repo.
 3. Build command: (vacío). Publish directory: `.` → Deploy.
 4. Copia la URL `https://<nombre>.netlify.app` (es HTTPS automático).
+
+## Evidencias
+Capturas de Lighthouse, WAVE y pruebas responsive en `docs/evidencias/`.
+
+
+
