@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a63c9">
+  <meta name="description" content="Muchic - Soto S.A.C.: venta y delivery de bidones de agua natural y gasificada para hogares y empresas.">
+  <title>Muchic | Agua pura, vida mejor</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido principal</a>
+
+  <!-- ENCABEZADO -->
+  <header class="header">
+    <div class="header__top contenedor">
+      <a href="#inicio" class="logo"><img src="img/logo.svg" alt="Muchic – Soto S.A.C."></a>
+      <form class="buscador" role="search" onsubmit="return false">
+        <label for="q" class="sr-only">Buscar producto</label>
+        <input id="q" type="search" placeholder="¿Qué producto buscas?">
+        <button type="submit" aria-label="Buscar"><span aria-hidden="true">&#128269;</span></button>
+      </form>
+      <a href="#login" class="header__cuenta" id="cuentaEnlace">&#128100; <span id="cuentaTexto">Iniciar sesión</span></a>
+      <button type="button" class="header__salir" id="btnSalir" hidden>Salir</button>
+      <a href="pedido.html" class="carrito" aria-label="Ir al carrito de compras">&#128722;<span id="contador">0</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false">&#9776;</button>
+    </div>
+    <nav class="nav" id="menu" aria-label="Navegación principal">
+      <ul class="contenedor">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#empresas">Para empresas</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#faq">Preguntas frecuentes</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <!--  HERO -->
+    <section class="hero" id="inicio">
+      <div class="hero__texto contenedor">
+        <h1>Agua pura,<br>vida mejor</h1>
+        <p>Hidratación para tu hogar y tu empresa.</p>
+        <a href="#productos" class="btn">Comprar ahora</a>
+      </div>
+      <div class="hero__imgs">
+        <img src="img/bidon-natural.webp" alt="Bidón Muchic agua natural">
+        <img src="img/bidon-gasificada.webp" alt="Bidón Muchic agua gasificada">
+      </div>
+    </section>
+
+    <!-- BENEFICIOS -->
+    <section class="beneficios contenedor" aria-label="Beneficios">
+      <article><span>&#128666;</span><h2>Entrega a domicilio</h2><p>Rápida y segura</p></article>
+      <article><span>&#128737;</span><h2>Compra fácil y segura</h2><p>Múltiples medios de pago</p></article>
+      <article><span>&#127970;</span><h2>Atención a empresas</h2><p>Pedidos al por mayor</p></article>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section class="productos contenedor" id="productos">
+      <h2>Nuestros productos</h2>
+      <p class="nota-imagenes">Imágenes referenciales del catálogo.</p>
+      <div class="grid-productos">
+        <article class="card">
+          <img src="img/bidon-natural.webp" alt="Bidón Muchic agua natural 20 L">
+          <h3>Bidón Muchic Agua Natural 20 L</h3>
+          <p class="precio">S/ 12.00</p>
+          <button class="btn btn--bloque" data-id="natural">Agregar al carrito</button>
+        </article>
+        <article class="card">
+          <img src="img/bidon-gasificada.webp" alt="Bidón Muchic agua gasificada 20 L">
+          <h3>Bidón Muchic Agua Gasificada 20 L</h3>
+          <p class="precio">S/ 15.00</p>
+          <button class="btn btn--bloque" data-id="gasificada">Agregar al carrito</button>
+        </article>
+        <article class="card">
+          <img loading="lazy" decoding="async" src="img/dispensador.webp" alt="Dispensador manual para bidón">
+          <h3>Dispensador Manual</h3>
+          <p class="precio">S/ 25.00</p>
+          <button class="btn btn--bloque" data-id="dispensador">Agregar al carrito</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- PARA EMPRESAS -->
+    <section class="empresas" id="empresas">
+      <div class="contenedor">
+        <h2>Para empresas</h2>
+        <p>Abastecemos oficinas, colegios y negocios con entregas programadas.</p>
+        <ul>
+          <li>Entregas semanales o quincenales</li>
+          <li>Factura electrónica</li>
+          <li>Descuento por volumen</li>
+        </ul>
+        <div class="tabla-wrap">
+          <table>
+            <caption>Precio referencial por bidón (agua natural)</caption>
+            <thead><tr><th>Cantidad</th><th>Precio unitario</th></tr></thead>
+            <tbody>
+              <tr><td>1 – 9</td><td>S/ 12.00</td></tr>
+              <tr><td>10 – 29</td><td>S/ 11.00</td></tr>
+              <tr><td>30 a más</td><td>S/ 10.00</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section class="nosotros contenedor" id="nosotros">
+      <h2>Nosotros</h2>
+      <p>Muchic – Soto S.A.C. es una empresa dedicada a la distribución de agua en bidones. Nuestro objetivo es que comprar agua sea tan simple como hacer clic: sin llamadas, sin esperas.</p>
+    </section>
+
+    <!-- PREGUNTAS FRECUENTES -->
+    <section class="faq contenedor" id="faq">
+      <h2>Preguntas frecuentes</h2>
+      <details><summary>¿En cuánto tiempo llega mi pedido?</summary><p>Entre 1 y 2 días hábiles.</p></details>
+      <details><summary>¿Qué medios de pago aceptan?</summary><p>Yape, Plin, tarjeta de débito/crédito y transferencia bancaria.</p></details>
+    </section>
+
+    <!-- CUENTA: INICIAR SESIÓN / CREAR CUENTA (formularios validados con JavaScript) -->
+    <section class="formulario" id="login" aria-labelledby="titulo-login">
+      <div class="contenedor">
+        <h2 id="titulo-login">Mi cuenta</h2>
+
+        <!-- Visible solo con la sesión cerrada -->
+        <div id="auth-formularios">
+          <div class="pestanas" role="tablist" aria-label="Acceso a la cuenta">
+            <button type="button" role="tab" id="tab-login" class="pestana" aria-selected="true" aria-controls="panel-login">Iniciar sesión</button>
+            <button type="button" role="tab" id="tab-registro" class="pestana" aria-selected="false" aria-controls="panel-registro" tabindex="-1">Crear cuenta</button>
+          </div>
+
+          <div role="tabpanel" id="panel-login" aria-labelledby="tab-login">
+            <form id="form-login" action="#" method="post" novalidate>
+              <div class="campo">
+                <label for="login-correo">Correo electrónico <span class="req" aria-hidden="true">*</span></label>
+                <input type="email" id="login-correo" name="correo" autocomplete="email" required aria-required="true" aria-invalid="false" aria-describedby="login-correo-error" placeholder="nombre@dominio.com">
+                <p class="error" id="login-correo-error"></p>
+              </div>
+              <div class="campo">
+                <label for="login-clave">Contraseña <span class="req" aria-hidden="true">*</span></label>
+                <div class="campo__clave">
+                  <input type="password" id="login-clave" name="clave" autocomplete="current-password" required aria-required="true" aria-invalid="false" aria-describedby="login-clave-ayuda login-clave-error">
+                  <button type="button" id="toggle-clave" class="btn-link" aria-pressed="false" aria-controls="login-clave">Mostrar</button>
+                </div>
+                <p class="ayuda" id="login-clave-ayuda">Mínimo 8 caracteres, con letras y números.</p>
+                <p class="error" id="login-clave-error"></p>
+              </div>
+              <button type="submit" class="btn">Ingresar</button>
+              <div class="form-estado" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <div role="tabpanel" id="panel-registro" aria-labelledby="tab-registro" hidden>
+            <form id="form-registro" action="#" method="post" novalidate>
+              <div class="form-grid">
+                <div class="campo">
+                  <label for="r-nombre">Nombres y apellidos <span class="req" aria-hidden="true">*</span></label>
+                  <input type="text" id="r-nombre" name="nombre" autocomplete="name" required aria-required="true" aria-invalid="false" aria-describedby="r-nombre-error" placeholder="Ej. Ana Soto Rojas">
+                  <p class="error" id="r-nombre-error"></p>
+                </div>
+                <div class="campo">
+                  <label for="r-telefono">Celular <span class="req" aria-hidden="true">*</span></label>
+                  <input type="tel" id="r-telefono" name="telefono" inputmode="numeric" maxlength="9" autocomplete="tel-national" required aria-required="true" aria-invalid="false" aria-describedby="r-telefono-ayuda r-telefono-error" placeholder="9XXXXXXXX">
+                  <p class="ayuda" id="r-telefono-ayuda">9 dígitos, empieza con 9.</p>
+                  <p class="error" id="r-telefono-error"></p>
+                </div>
+                <div class="campo">
+                  <label for="r-correo">Correo electrónico <span class="req" aria-hidden="true">*</span></label>
+                  <input type="email" id="r-correo" name="correo" autocomplete="email" required aria-required="true" aria-invalid="false" aria-describedby="r-correo-error" placeholder="nombre@dominio.com">
+                  <p class="error" id="r-correo-error"></p>
+                </div>
+                <div class="campo">
+                  <label for="r-clave">Contraseña <span class="req" aria-hidden="true">*</span></label>
+                  <input type="password" id="r-clave" name="clave" autocomplete="new-password" required aria-required="true" aria-invalid="false" aria-describedby="r-clave-ayuda r-clave-error">
+                  <p class="ayuda" id="r-clave-ayuda">Mínimo 8 caracteres, con letras y números.</p>
+                  <p class="error" id="r-clave-error"></p>
+                </div>
+                <div class="campo">
+                  <label for="r-confirmar">Repite la contraseña <span class="req" aria-hidden="true">*</span></label>
+                  <input type="password" id="r-confirmar" name="confirmar" autocomplete="new-password" required aria-required="true" aria-invalid="false" aria-describedby="r-confirmar-error">
+                  <p class="error" id="r-confirmar-error"></p>
+                </div>
+              </div>
+              <div class="campo campo--check">
+                <label class="check">
+                  <input type="checkbox" id="r-terminos" name="terminos" required aria-required="true" aria-invalid="false" aria-describedby="r-terminos-error">
+                  <span>Acepto el tratamiento de mis datos personales para gestionar mi cuenta y mis pedidos. <span class="req" aria-hidden="true">*</span></span>
+                </label>
+                <p class="error" id="r-terminos-error"></p>
+              </div>
+              <button type="submit" class="btn">Crear cuenta</button>
+              <div class="form-estado" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Visible solo con la sesión iniciada -->
+        <div id="auth-panel" class="panel-sesion" hidden>
+          <p>Sesión iniciada como <strong id="auth-nombre"></strong> (<span id="auth-correo"></span>).</p>
+          <div class="acciones">
+            <a href="pedido.html" class="btn">Ver mi carrito y mis pedidos</a>
+            <button type="button" class="btn btn--sec" id="btnSalirPanel">Cerrar sesión</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO / CONSULTAS (formulario validado con JavaScript) -->
+    <section class="formulario formulario--alt" id="contacto" aria-labelledby="titulo-contacto">
+      <div class="contenedor">
+        <h2 id="titulo-contacto">Contacto y consultas</h2>
+        <p class="ayuda ayuda--intro">¿Dudas o cotización para tu empresa? Escríbenos. Los campos marcados con <span aria-hidden="true">*</span><span class="sr-only">asterisco</span> son obligatorios.</p>
+        <form id="form-contacto" action="#" method="post" novalidate>
+          <div class="form-grid">
+            <div class="campo">
+              <label for="c-nombre">Nombres y apellidos <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="c-nombre" name="nombre" autocomplete="name" required aria-required="true" aria-invalid="false" aria-describedby="c-nombre-error" placeholder="Ej. Ana Soto Rojas">
+              <p class="error" id="c-nombre-error"></p>
+            </div>
+            <div class="campo">
+              <label for="c-telefono">Celular <span class="req" aria-hidden="true">*</span></label>
+              <input type="tel" id="c-telefono" name="telefono" inputmode="numeric" maxlength="9" autocomplete="tel-national" required aria-required="true" aria-invalid="false" aria-describedby="c-telefono-ayuda c-telefono-error" placeholder="9XXXXXXXX">
+              <p class="ayuda" id="c-telefono-ayuda">9 dígitos, empieza con 9.</p>
+              <p class="error" id="c-telefono-error"></p>
+            </div>
+            <div class="campo">
+              <label for="c-correo">Correo electrónico <span class="req" aria-hidden="true">*</span></label>
+              <input type="email" id="c-correo" name="correo" autocomplete="email" required aria-required="true" aria-invalid="false" aria-describedby="c-correo-error" placeholder="nombre@dominio.com">
+              <p class="error" id="c-correo-error"></p>
+            </div>
+            <div class="campo">
+              <label for="c-tipo">Tipo de cliente <span class="req" aria-hidden="true">*</span></label>
+              <select id="c-tipo" name="tipo" required aria-required="true" aria-invalid="false" aria-describedby="c-tipo-error">
+                <option value="">Selecciona…</option>
+                <option value="hogar">Hogar</option>
+                <option value="empresa">Empresa</option>
+              </select>
+              <p class="error" id="c-tipo-error"></p>
+            </div>
+            <div class="campo" id="grupo-ruc" hidden>
+              <label for="c-ruc">RUC de la empresa <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="c-ruc" name="ruc" inputmode="numeric" maxlength="11" autocomplete="off" aria-invalid="false" aria-describedby="c-ruc-error" placeholder="11 dígitos">
+              <p class="error" id="c-ruc-error"></p>
+            </div>
+          </div>
+          <div class="campo">
+            <label for="c-mensaje">Mensaje <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="c-mensaje" name="mensaje" rows="4" required aria-required="true" aria-invalid="false" aria-describedby="c-contador c-mensaje-error" placeholder="Cuéntanos en qué podemos ayudarte (mínimo 10 caracteres)…"></textarea>
+            <p class="ayuda" id="c-contador">300 caracteres restantes</p>
+            <p class="error" id="c-mensaje-error"></p>
+          </div>
+          <div class="campo campo--check">
+            <label class="check">
+              <input type="checkbox" id="c-terminos" name="terminos" required aria-required="true" aria-invalid="false" aria-describedby="c-terminos-error">
+              <span>Acepto el tratamiento de mis datos personales para atender mi consulta. <span class="req" aria-hidden="true">*</span></span>
+            </label>
+            <p class="error" id="c-terminos-error"></p>
+          </div>
+          <button type="submit" class="btn">Enviar consulta</button>
+          <div class="form-estado" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="footer">
+    <div class="contenedor footer__grid">
+      <div><strong>Muchic – Soto S.A.C.</strong><p>Pimentel, Lambayeque – Perú</p></div>
+      <nav aria-label="Enlaces del pie"><a href="#productos">Productos</a> <a href="#empresas">Empresas</a> <a href="#contacto">Contacto</a> <a href="pedido.html">Mi carrito</a></nav>
+      <p>&copy; 2026 Muchic. Prototipo académico – FTW, USS.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Librería de la base de datos en línea (solo se usa si js/config.js tiene credenciales) -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/catalogo.js"></script>
+  <script src="js/carrito.js"></script>
+  <script src="js/validaciones.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/sesion.js"></script>
+  <script src="js/formularios.js"></script>
+</body>
+</html>

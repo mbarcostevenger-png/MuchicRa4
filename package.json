@@ -1,0 +1,16 @@
+{
+  "name": "muchic",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "bundle": "esbuild src/main.jsx --bundle --minify --jsx=automatic --define:process.env.NODE_ENV=\\\"production\\\" --outfile=js/pedido.bundle.js",
+    "watch": "npm run bundle -- --watch"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0"
+  }
+}
